@@ -9,24 +9,30 @@
 .res-chip {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  padding: 6px 14px;
+  gap: 7px;
+  padding: 7px 14px;
   border-radius: 999px;
-  border: 1px solid #e2e8f0;
-  background: white;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
   font-size: 13px;
-  font-weight: 500;
-  color: #475569;
+  font-weight: 600;
+  color: var(--text-secondary);
   cursor: pointer;
   transition: all 0.15s;
+  font-family: inherit;
 }
 
-.res-chip:hover { border-color: #1d4ed8; color: #1d4ed8; }
+.res-chip:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--primary-subtle);
+}
 
 .res-chip.active {
-  background: #1d4ed8;
-  border-color: #1d4ed8;
+  background: var(--primary);
+  border-color: var(--primary);
   color: white;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.3);
 }
 
 .chip-count {
@@ -38,38 +44,39 @@
 }
 
 .res-chip:not(.active) .chip-count {
-  background: #f1f5f9;
-  color: #64748b;
+  background: var(--surface-alt);
+  color: var(--text-muted);
 }
 
 /* Table extras */
 .guest-link {
-  color: #1d4ed8;
+  color: var(--primary);
   cursor: pointer;
-  font-weight: 500;
+  font-weight: 600;
 }
 
 .guest-link:hover { text-decoration: underline; }
 
-.balance-due  { color: #ef4444; font-weight: 600; }
-.balance-paid { color: #10b981; font-weight: 600; }
+.balance-due  { color: var(--danger);  font-weight: 700; }
+.balance-paid { color: var(--success); font-weight: 700; }
 
 /* Price preview */
 .price-preview {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #f0f9ff;
-  border: 1px solid #bae6fd;
-  border-radius: 8px;
-  padding: 10px 14px;
+  background: var(--info-bg);
+  border: 1px solid rgba(59, 130, 246, 0.25);
+  border-radius: 10px;
+  padding: 11px 16px;
   font-size: 14px;
-  color: #0369a1;
+  color: var(--info);
+  font-weight: 500;
 }
 
 .price-preview strong {
   font-size: 18px;
-  font-weight: 700;
+  font-weight: 800;
 }
 
 /* Reservation Detail */
@@ -80,97 +87,99 @@
 .res-detail-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 16px;
+  gap: 14px;
 }
 
 .res-detail-section {
-  background: #f8fafc;
-  border-radius: 8px;
+  background: var(--surface-alt);
+  border-radius: 10px;
   padding: 14px;
+  border: 1px solid var(--border);
 }
 
 .rds-title {
-  font-size: 11px;
-  font-weight: 600;
+  font-size: 10px;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: #94a3b8;
-  margin-bottom: 6px;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 7px;
 }
 
 .rds-value {
   font-size: 15px;
-  font-weight: 600;
-  color: #0f172a;
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
 .rds-sub {
   font-size: 13px;
-  color: #64748b;
-  margin-top: 2px;
+  color: var(--text-secondary);
+  margin-top: 3px;
 }
 
 .res-detail-dates {
   display: flex;
   align-items: center;
   gap: 12px;
-  background: #f8fafc;
-  border-radius: 8px;
+  background: var(--surface-alt);
+  border-radius: 10px;
   padding: 14px;
+  border: 1px solid var(--border);
 }
 
 .rdd-item { flex: 1; }
 
 .rdd-label {
-  font-size: 11px;
-  font-weight: 600;
+  font-size: 10px;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: #94a3b8;
-  margin-bottom: 4px;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 5px;
 }
 
 .rdd-value {
   font-size: 15px;
-  font-weight: 600;
-  color: #0f172a;
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
 .rdd-arrow {
   font-size: 18px;
-  color: #94a3b8;
+  color: var(--text-muted);
 }
 
 .res-detail-finance {
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
   overflow: hidden;
 }
 
 .rdf-row {
   display: flex;
   justify-content: space-between;
-  padding: 10px 14px;
+  padding: 11px 16px;
   font-size: 14px;
-  color: #475569;
-  border-bottom: 1px solid #f1f5f9;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border);
 }
 
 .rdf-row:last-child { border-bottom: none; }
 
 .rdf-balance {
-  background: #f8fafc;
-  font-weight: 600;
-  color: #0f172a;
+  background: var(--surface-alt);
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
 .res-detail-requests {
-  background: #fffbeb;
-  border: 1px solid #fde68a;
-  border-radius: 8px;
+  background: var(--warning-bg);
+  border: 1px solid rgba(245, 158, 11, 0.25);
+  border-radius: 10px;
   padding: 14px;
   font-size: 14px;
-  color: #92400e;
+  color: var(--warning-text);
 }
 
 .res-detail-actions {
