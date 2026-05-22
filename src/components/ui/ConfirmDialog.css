@@ -1,0 +1,43 @@
+.confirm-message {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  transition: all 0.15s;
+  cursor: pointer;
+}
+
+.btn-primary  { background: #1d4ed8; color: white; }
+.btn-primary:hover  { background: #1e40af; }
+
+.btn-danger   { background: #ef4444; color: white; }
+.btn-danger:hover   { background: #dc2626; }
+
+.btn-ghost    { background: transparent; color: #475569; border: 1px solid #e2e8f0; }
+.btn-ghost:hover    { background: #f8fafc; }
+
+.btn-success  { background: #10b981; color: white; }
+.btn-success:hover  { background: #059669; }
+
+.btn-warning  { background: #f59e0b; color: white; }
+.btn-warning:hover  { background: #d97706; }
+
+.btn-sm { padding: 6px 12px; font-size: 13px; }
+.btn-lg { padding: 12px 24px; font-size: 15px; }

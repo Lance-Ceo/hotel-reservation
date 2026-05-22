@@ -1,0 +1,220 @@
+/* Reuse page-header, page-title, page-subtitle from Dashboard.css */
+
+.filters-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 9px 14px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  color: #0f172a;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.search-input:focus { border-color: #1d4ed8; }
+
+.filter-select {
+  padding: 9px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  background: white;
+  color: #334155;
+  outline: none;
+  cursor: pointer;
+}
+
+.result-count {
+  font-size: 13px;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+/* Room Grid */
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.room-card {
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  padding: 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: box-shadow 0.15s;
+}
+
+.room-card:hover { box-shadow: var(--shadow-md); }
+
+.room-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.room-number {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.room-type {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.room-details {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.room-detail {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.room-price {
+  font-weight: 600;
+  color: #1d4ed8;
+}
+
+.room-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.amenity-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  background: #f1f5f9;
+  color: #475569;
+  border-radius: 4px;
+  font-weight: 500;
+}
+
+.amenity-more {
+  background: #e2e8f0;
+  color: #64748b;
+}
+
+.room-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 48px;
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+/* Form */
+.form { display: flex; flex-direction: column; gap: 16px; }
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 14px;
+}
+
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+
+.form-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.form-input {
+  padding: 9px 12px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #0f172a;
+  background: white;
+  outline: none;
+  transition: border-color 0.15s;
+  width: 100%;
+}
+
+.form-input:focus { border-color: #1d4ed8; box-shadow: 0 0 0 3px rgba(29,78,216,0.1); }
+
+textarea.form-input { resize: vertical; min-height: 80px; }
+
+.amenities-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.amenity-check {
+  padding: 5px 12px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+  font-size: 13px;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.15s;
+  user-select: none;
+}
+
+.amenity-check:hover { border-color: #1d4ed8; color: #1d4ed8; }
+.amenity-check.checked { background: #dbeafe; border-color: #1d4ed8; color: #1d4ed8; font-weight: 500; }
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #f1f5f9;
+}
+
+/* Reuse .btn classes from ConfirmDialog.css */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  transition: all 0.15s;
+  cursor: pointer;
+}
+
+.btn-primary  { background: #1d4ed8; color: white; }
+.btn-primary:hover  { background: #1e40af; }
+.btn-danger   { background: #ef4444; color: white; }
+.btn-danger:hover   { background: #dc2626; }
+.btn-ghost    { background: transparent; color: #475569; border: 1px solid #e2e8f0; }
+.btn-ghost:hover    { background: #f8fafc; }
+.btn-success  { background: #10b981; color: white; }
+.btn-success:hover  { background: #059669; }
+.btn-warning  { background: #f59e0b; color: white; }
+.btn-warning:hover  { background: #d97706; }
+.btn-sm { padding: 6px 12px; font-size: 13px; }
